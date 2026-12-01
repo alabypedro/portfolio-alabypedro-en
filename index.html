@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedro Alaby — Video Editor for Gaming Creators</title>
+  <meta name="description" content="Content video editor specializing in gaming YouTubers (Minecraft, Roblox, Valorant, streams). Long-form videos and Shorts.">
+  <meta property="og:title" content="Pedro Alaby — Video Editor">
+  <meta property="og:description" content="Video editing for gaming YouTubers. Long-form videos and Shorts.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="bg-canvas" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a class="brand" href="#home">
+        <span class="rec-dot" aria-hidden="true"></span>
+        <span>Pedro Alaby</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#videos">Videos</a></li>
+        <li><a href="#aboutme">About Me</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="avatar-wrap">
+        <img class="avatar-img" src="/avatar.avif" alt="Pedro Alaby" onerror="this.style.display='none'">
+      </div>
+      <div class="status-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Commissions Open</span>
+      </div>
+      <h1>Pedro Alaby</h1>
+      <p class="hero-sub">Video Editor for Gaming Creators — Minecraft, Roblox, Valorant &amp; Streams.</p>
+      <a class="btn-primary" href="#videos">
+        <span>See Portfolio</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </a>
+    </section>
+
+    <div class="v-divider" aria-hidden="true"></div>
+
+    <!-- LONG-FORM VIDEOS -->
+    <section class="section-wrap" id="videos">
+      <div class="glass-box">
+        <p class="section-label">Long-Form</p>
+        <h2 class="section-title">YouTube Videos</h2>
+        <div class="long-grid" id="long-grid"></div>
+      </div>
+    </section>
+
+    <div class="v-divider" aria-hidden="true"></div>
+
+    <!-- SHORT-FORM VIDEOS -->
+    <section class="section-wrap" id="shorts">
+      <div class="glass-box">
+        <p class="section-label">Short-Form</p>
+        <h2 class="section-title">Shorts &amp; Reels</h2>
+        <div class="shorts-grid" id="shorts-grid"></div>
+      </div>
+    </section>
+
+    <div class="v-divider" aria-hidden="true"></div>
+
+    <!-- ABOUT ME -->
+    <section class="section-wrap" id="aboutme">
+      <div class="glass-box">
+        <p class="section-label">About</p>
+        <h2 class="section-title">About Me</h2>
+        <p class="about-text">
+          I'm Pedro Alaby, a content video editor specializing in gaming YouTubers and streamers.
+          I focus on tight pacing, clean audio, retention-driven storytelling, and reliable turnaround times so you can focus on recording while I handle the edit.
+        </p>
+        <div class="clients-block" id="clients-block" hidden>
+          <h3 class="clients-title">My Clients</h3>
+          <div class="clients-grid" id="clients-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="v-divider" aria-hidden="true"></div>
+
+    <!-- CONTACT -->
+    <section class="contact-box" id="contact">
+      <p class="section-label">Get In Touch</p>
+      <h2 class="section-title">Contact</h2>
+      <p class="contact-cta">Send me a message and let's work together.</p>
+
+      <div class="contact-buttons">
+        <button type="button" class="btn-primary" id="discord-btn" data-handle="alabypedro">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+          </svg>
+          <span id="discord-label">Discord: @alabypedro</span>
+        </button>
+
+        <a class="btn-ghost" href="https://x.com/alabypedro" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+          <span>Twitter / X</span>
+        </a>
+
+        <a class="btn-ghost" href="mailto:alabypedro@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          <span>Email</span>
+        </a>
+      </div>
+      <p class="discord-hint">Click Discord to copy username: @alabypedro</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="#home">Home</a>
+      <a href="#videos">Videos</a>
+      <a href="#aboutme">About Me</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="footer-copy">&copy; 2026 Pedro Alaby. All rights reserved.</p>
+  </footer>
+
+  <script src="/config.js"></script>
+  <script>
+    const cfg = window.PORTFOLIO_CONFIG || {};
+    const TAG = cfg.LOCALE_TAG || "[EN]";
+
+    // Mobile menu
+    const toggle = document.getElementById("nav-toggle");
+    const navLinks = document.getElementById("nav-links");
+    toggle.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", String(open));
+    });
+    navLinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+    }));
+
+    // Discord copy button
+    const discordBtn = document.getElementById("discord-btn");
+    const discordLabel = document.getElementById("discord-label");
+    discordBtn.addEventListener("click", async () => {
+      const handle = discordBtn.dataset.handle;
+      try {
+        await navigator.clipboard.writeText(handle);
+        discordLabel.textContent = "Copied!";
+        setTimeout(() => { discordLabel.textContent = "Discord: @" + handle; }, 2000);
+      } catch {
+        discordLabel.textContent = "@" + handle;
+      }
+    });
+
+    function esc(s) {
+      return String(s || "").replace(/[&<>"']/g, c => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[c]));
+    }
+
+    function stripTag(sub) {
+      if (!sub) return "";
+      return sub.startsWith(TAG) ? sub.slice(TAG.length).trim() : sub.trim();
+    }
+
+    function renderVideoCard(v, isShort) {
+      const cleanSub = stripTag(v.subtitle);
+      const thumb = `https://i.ytimg.com/vi/${encodeURIComponent(v.youtube_id)}/hqdefault.jpg`;
+      return `
+        <div class="video-card ${isShort ? "short" : ""}" data-yt="${esc(v.youtube_id)}">
+          <button type="button" class="yt-facade" aria-label="Play ${esc(v.title)}">
+            <img src="${thumb}" alt="${esc(v.title)}" loading="lazy">
+            <span class="yt-play" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg>
+            </span>
+            <div class="yt-caption">
+              <strong>${esc(v.title)}</strong>
+              ${cleanSub ? `<span>${esc(cleanSub)}</span>` : ""}
+            </div>
+          </button>
+        </div>
+      `;
+    }
+
+    function renderPlaceholders(count, isShort) {
+      return Array.from({ length: count }, (_, i) => `
+        <div class="video-card ${isShort ? "short" : ""}">
+          <div class="video-placeholder">
+            <div class="ph-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>
+            </div>
+            <strong>${isShort ? `Short #${i + 1}` : `Long-Form Edit #${i + 1}`}</strong>
+            <span>Coming soon</span>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function wireFacades(root) {
+      root.querySelectorAll(".yt-facade").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const card = btn.closest(".video-card");
+          const id = card.dataset.yt;
+          const iframe = document.createElement("iframe");
+          iframe.src = `https://www.youtube.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
+          iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+          iframe.allowFullscreen = true;
+          card.innerHTML = "";
+          card.appendChild(iframe);
+        });
+      });
+    }
+
+    function renderClients() {
+      const clients = window.PORTFOLIO_CLIENTS || [];
+      if (!clients.length) return;
+      document.getElementById("clients-block").hidden = false;
+      document.getElementById("clients-grid").innerHTML = clients.map(c => `
+        <a class="client-card" href="${esc(c.url || "#")}" ${c.url ? 'target="_blank" rel="noopener noreferrer"' : ""}>
+          <img class="client-avatar" src="${esc(c.avatar)}" alt="${esc(c.name)}" loading="lazy">
+          <span class="client-name">${esc(c.name)}</span>
+          <span class="client-subs">${esc(c.subs)}</span>
+        </a>
+      `).join("");
+    }
+
+    async function loadVideos() {
+      let all = window.PORTFOLIO_FALLBACK || [];
+      if (cfg.SUPABASE_URL && cfg.SUPABASE_ANON_KEY) {
+        try {
+          const res = await fetch(`${cfg.SUPABASE_URL}/rest/v1/videos?select=*&order=position.asc`, {
+            headers: {
+              apikey: cfg.SUPABASE_ANON_KEY,
+              Authorization: `Bearer ${cfg.SUPABASE_ANON_KEY}`
+            }
+          });
+          if (res.ok) {
+            const data = await res.json();
+            // Strictly filter only English-tagged videos so BR videos never appear on the gringo portfolio
+            all = data.filter(v => typeof v.subtitle === "string" && v.subtitle.startsWith(TAG));
+          }
+        } catch (err) {
+          console.warn("Could not fetch videos:", err);
+        }
+      }
+
+      const longs = all.filter(v => v.format !== "vertical");
+      const shorts = all.filter(v => v.format === "vertical");
+
+      const longGrid = document.getElementById("long-grid");
+      const shortsGrid = document.getElementById("shorts-grid");
+
+      longGrid.innerHTML = longs.length ? longs.map(v => renderVideoCard(v, false)).join("") : renderPlaceholders(3, false);
+      shortsGrid.innerHTML = shorts.length ? shorts.map(v => renderVideoCard(v, true)).join("") : renderPlaceholders(3, true);
+
+      wireFacades(longGrid);
+      wireFacades(shortsGrid);
+    }
+
+    renderClients();
+    loadVideos();
+  </script>
+</body>
+</html>
