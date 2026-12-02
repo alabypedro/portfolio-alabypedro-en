@@ -1,3 +1,5 @@
 User-agent: *
 Disallow: /admin.html
 Disallow: /admin
+
+Sitemap: https://peteralaby.netlify.app/sitemap.xml
